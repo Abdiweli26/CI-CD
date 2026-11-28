@@ -19,7 +19,7 @@ jobs:
         python-version: ${{ matrix.python-version }}
     
     - name : Install dependencies 
-      run: |
+      run: | ""
         cd chapter1
         python3 -m pip install --upgrade pip
         if [ -f requirements.txt ]; then pip install -r requirements.txt
@@ -32,3 +32,8 @@ jobs:
     - name : notify success
       run: echo "Tests passed on python ${{ matrix.python-version }}"
       if: success ()
+    
+    - name : use secrets
+      run: echo "The secret is ${{ secrets.TEST_SECRET}}"
+        
+    
