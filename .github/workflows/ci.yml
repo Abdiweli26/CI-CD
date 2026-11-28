@@ -34,6 +34,6 @@ jobs:
       if: success ()
     
     - name : use secrets
-      run: echo "The secret is ${{ secrets.TEST_SECRET}}"
+      run: echo "The secret is ${{ secrets.test_secret}}"
         
     
