@@ -33,7 +33,6 @@ jobs:
       run: echo "Tests passed on python ${{ matrix.python-version }}"
       if: success ()
     
-    - name : use secrets
-      run: echo "The secret is ${{ secrets.test_secret}}"
-        
-    
+    - name : use secrets 
+      run: echo "My secret is ${{ secrets.test_secret }}"
+      
